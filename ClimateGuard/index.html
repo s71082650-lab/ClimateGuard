@@ -1,0 +1,2413 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ClimateGuard - İklim değişikliğiyle mücadelede bilgi, eylem ve topluluk gücü. Güncel haberler, eğitici makaleler ve pratik çözümler.">
+    <meta name="keywords" content="iklim değişikliği, küresel ısınma, sürdürülebilirlik, çevre, iklim bilimi">
+    <meta name="author" content="ClimateGuard">
+    <meta property="og:title" content="ClimateGuard - İklim Değişikliği Farkındalık Platformu">
+    <meta property="og:description" content="İklim değişikliğiyle mücadelede bilgi, eylem ve topluluk gücü">
+    <meta property="og:type" content="website">
+    <title>ClimateGuard - İklim Değişikliği Farkındalık Platformu</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-globe-americas text-success me-2"></i>
+                ClimateGuard
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#news">Haberler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#articles">Makaleler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#solutions">Çözümler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#events">Etkinlikler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Hakkımızda</a></li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal"><i class="fas fa-sign-in-alt me-1"></i>Giriş</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#registerModal"><i class="fas fa-user-plus me-1"></i>Kayıt</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-user me-1"></i>Kullanıcı
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-user-circle me-2"></i>Profil</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-bookmark me-2"></i>Kaydedilen Makaleler</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="fas fa-sign-out-alt me-2"></i>Oturumu Kapat</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">
+                <i class="fas fa-leaf text-success me-3"></i>
+                ClimateGuard
+            </h1>
+            <p class="lead mb-4">İklim değişikliğiyle mücadelede bilgi, eylem ve topluluk gücü</p>
+            <div class="hero-buttons">
+                <a href="#solutions" class="btn btn-primary btn-lg me-3">
+                    <i class="fas fa-lightbulb me-2"></i>Çözümleri Keşfet
+                </a>
+                <a href="#news" class="btn btn-outline-light btn-lg">
+                    <i class="fas fa-newspaper me-2"></i>Güncel Haberler
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Content -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-star text-warning me-3"></i>
+                Öne Çıkan İçerikler
+            </h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="img/sonhaberler.webp" class="card-img-top" alt="Son Haberler" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-primary">Güncel</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <i class="fas fa-newspaper text-primary me-2"></i>
+                                Son Haberler
+                            </h5>
+                            <p class="card-text flex-grow-1">İklim değişikliği konusundaki en güncel gelişmeleri takip edin.</p>
+                            <div class="mt-auto">
+                                <p class="text-muted small mb-2">
+                                    <i class="fas fa-clock me-1"></i>Günlük güncellenir
+                                </p>
+                                <a href="#news" class="btn btn-outline-primary btn-sm">Detaylar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="img/egitimmakaleleri.jpeg" class="card-img-top" alt="Eğitici Makaleler" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-success">Eğitim</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <i class="fas fa-graduation-cap text-success me-2"></i>
+                                Eğitici Makaleler
+                            </h5>
+                            <p class="card-text flex-grow-1">İklim bilimi ve çözümler hakkında derinlemesine bilgi edinin.</p>
+                            <div class="mt-auto">
+                                <p class="text-muted small mb-2">
+                                    <i class="fas fa-user-tie me-1"></i>Uzman yazarlar
+                                </p>
+                                <a href="#articles" class="btn btn-outline-success btn-sm">Detaylar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="img/cözüm.jpg" class="card-img-top" alt="Pratik Çözümler" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-info">Pratik</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <i class="fas fa-tools text-info me-2"></i>
+                                Pratik Çözümler
+                            </h5>
+                            <p class="card-text flex-grow-1">Günlük yaşamda uygulayabileceğiniz sürdürülebilir çözümler.</p>
+                            <div class="mt-auto">
+                                <p class="text-muted small mb-2">
+                                    <i class="fas fa-list-check me-1"></i>Adım adım kılavuzlar
+                                </p>
+                                <a href="#solutions" class="btn btn-outline-info btn-sm">Detaylar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Climate Facts -->
+    <section class="py-5 climate-fact">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-chart-line text-danger me-3"></i>
+                İklim Gerçekleri
+            </h2>
+            <div class="row text-center">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <i class="fas fa-thermometer-half text-danger fa-3x"></i>
+                        </div>
+                        <h4 class="fact-number">1.1°C</h4>
+                        <p class="fact-description">Küresel sıcaklık artışı</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <i class="fas fa-cloud text-warning fa-3x"></i>
+                        </div>
+                        <h4 class="fact-number">420ppm</h4>
+                        <p class="fact-description">Atmosferik CO₂ seviyesi</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <i class="fas fa-water text-info fa-3x"></i>
+                        </div>
+                        <h4 class="fact-number">23cm</h4>
+                        <p class="fact-description">Deniz seviyesi yükselişi</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <i class="fas fa-users text-secondary fa-3x"></i>
+                        </div>
+                        <h4 class="fact-number">50M+</h4>
+                        <p class="fact-description">İklim mültecisi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-newspaper text-primary me-3"></i>
+                Son Haberler
+            </h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="img/cop.jpeg" class="card-img-top" alt="COP29 Zirvesi" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-primary">Güncel</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="news-meta mb-2">
+                                <span class="badge bg-secondary me-2">Küresel</span>
+                                <small class="text-muted">
+                                    <i class="fas fa-calendar me-1"></i>12 Ağustos 2025
+                                </small>
+                            </div>
+                            <h5 class="card-title">COP29 Zirvesi'nde Tarihi Anlaşma</h5>
+                            <p class="card-text flex-grow-1">Dünya liderleri karbon emisyonlarını 2030'a kadar %50 azaltma konusunda anlaştı. Bu anlaşma iklim değişikliğiyle mücadelede önemli bir dönüm noktası olarak görülüyor.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#cop29NewsModal">
+                                    <i class="fas fa-arrow-right me-1"></i>Devamını oku
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="panel.png" class="card-img-top" alt="Güneş Panelleri" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-success">Teknoloji</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="news-meta mb-2">
+                                <span class="badge bg-success me-2">Teknoloji</span>
+                                <small class="text-muted">
+                                    <i class="fas fa-calendar me-1"></i>10 Ağustos 2025
+                                </small>
+                            </div>
+                            <h5 class="card-title">Yeni Nesil Güneş Panelleri %30 Daha Verimli</h5>
+                            <p class="card-text flex-grow-1">Araştırmacılar, güneş enerjisinde çığır açacak yeni teknoloji geliştirdi. Bu gelişme yenilenebilir enerji maliyetlerini önemli ölçüde düşürecek.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#solarTechNewsModal">
+                                    <i class="fas fa-arrow-right me-1"></i>Devamını oku
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="img/enerji.jpg" class="card-img-top" alt="Yenilenebilir Enerji" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-info">Türkiye</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="news-meta mb-2">
+                                <span class="badge bg-info me-2">Türkiye</span>
+                                <small class="text-muted">
+                                    <i class="fas fa-calendar me-1"></i>8 Ağustos 2025
+                                </small>
+                            </div>
+                            <h5 class="card-title">Türkiye'de Yenilenebilir Enerji %60'a Ulaştı</h5>
+                            <p class="card-text flex-grow-1">Enerji Bakanlığı açıkladığı verilere göre yenilenebilir enerji payı rekor kırdı. Bu başarı sürdürülebilir enerji hedeflerine ulaşmada önemli bir adım.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-info btn-sm" data-bs-toggle="modal" data-bs-target="#turkeyEnergyNewsModal">
+                                    <i class="fas fa-arrow-right me-1"></i>Devamını oku
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-book-open text-success me-3"></i>
+                Eğitici Makaleler
+            </h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="img/iklim.png" class="card-img-top" alt="İklim Değişikliği" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-warning">Bilim</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="article-meta mb-3">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-user-tie text-primary me-2"></i>
+                                    <span class="text-muted">Prof. Dr. Ahmet Yılmaz</span>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-clock text-secondary me-2"></i>
+                                    <span class="text-muted">15 dk okuma</span>
+                                </div>
+                            </div>
+                            <h5 class="card-title">İklimm Değişikliğinin Nedenleri ve Etkileri</h5>
+                            <p class="card-text flex-grow-1">Sera gazları, küresel ısınma ve iklim sistemleri hakkında kapsamlı bir inceleme. Bu makalede iklim değişikliğinin temel nedenlerini ve dünya üzerindeki etkilerini detaylı olarak ele alıyoruz.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-warning btn-sm">
+                                    <i class="fas fa-book-open me-1"></i>Makaleyi oku
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-img-wrapper">
+                            <img src="img/karbon.jpg" class="card-img-top" alt="Karbon Ayak İzi" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-info">Rehber</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="article-meta mb-3">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-user-tie text-primary me-2"></i>
+                                    <span class="text-muted">Dr. Elif Kaya</span>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-clock text-secondary me-2"></i>
+                                    <span class="text-muted">12 dk okuma</span>
+                                </div>
+                            </div>
+                            <h5 class="card-title">Karbon Ayak İzi Nasıl Hesaplanır?</h5>
+                            <p class="card-text flex-grow-1">Bireysel ve kurumsal karbon ayak izi hesaplama yöntemleri ve azaltma stratejileri. Pratik örneklerle karbon ayak izinizi nasıl hesaplayacağınızı ve azaltacağınızı öğrenin.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-info btn-sm">
+                                    <i class="fas fa-book-open me-1"></i>Makaleyi oku
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-lightbulb text-warning me-3"></i>
+                Çözümler
+            </h2>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card h-100 solution-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://source.unsplash.com/400x200/?energy,saving" class="card-img-top" alt="Evde Enerji Tasarrufu" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-success">%30 Tasarruf</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column text-center">
+                            <div class="solution-icon mb-3">
+                                <i class="fas fa-home text-success fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Evde Enerji Tasarrufu</h5>
+                            <p class="card-text flex-grow-1">Elektrik tüketiminizi %30'a kadar azaltacak basit yöntemler. LED ampuller, akıllı termostatlar ve enerji verimli cihazlar ile tasarruf edin.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#energySavingModal">
+                                    <i class="fas fa-arrow-right me-1"></i>Detaylar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card h-100 solution-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://source.unsplash.com/400x200/?transport,bicycle" class="card-img-top" alt="Sürdürülebilir Ulaşım" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-primary">Ulaşım</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column text-center">
+                            <div class="solution-icon mb-3">
+                                <i class="fas fa-bicycle text-primary fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Sürdürülebilir Ulaşım</h5>
+                            <p class="card-text flex-grow-1">Toplu taşıma, bisiklet ve elektrikli araç kullanımı rehberi. Karbon ayak izinizi azaltacak ulaşım alternatiflerini keşfedin.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-primary btn-sm">
+                                    <i class="fas fa-arrow-right me-1"></i>Detaylar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card h-100 solution-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://source.unsplash.com/400x200/?recycling" class="card-img-top" alt="Geri Dönüşüm" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-info">Çevre</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column text-center">
+                            <div class="solution-icon mb-3">
+                                <i class="fas fa-recycle text-info fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Geri Dönüşüm</h5>
+                            <p class="card-text flex-grow-1">Doğru atık ayrıştırma ve geri dönüşüm teknikleri. Plastik, kağıt, cam ve organik atıkları nasıl ayrıştıracağınızı öğrenin.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-info btn-sm">
+                                    <i class="fas fa-arrow-right me-1"></i>Detaylar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card h-100 solution-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://source.unsplash.com/400x200/?gardening,organic" class="card-img-top" alt="Yeşil Bahçe" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-success">Doğa</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column text-center">
+                            <div class="solution-icon mb-3">
+                                <i class="fas fa-seedling text-success fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Yeşil Bahçe</h5>
+                            <p class="card-text flex-grow-1">Su tasarruflu bahçıvanlık ve organik tarım yöntemleri. Kendi sebzelerinizi yetiştirin ve doğaya katkıda bulunun.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-success btn-sm">
+                                    <i class="fas fa-arrow-right me-1"></i>Detaylar
+                                </a>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-calendar-alt text-danger me-3"></i>
+                Yaklaşan Etkinlikler
+            </h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 event-card">
+                        <div class="card-img-wrapper">
+                            <img src="img/1.png" class="card-img-top" alt="Gençlik Atölyesi" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-danger">Yakında</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="event-meta mb-3">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-calendar text-danger me-2"></i>
+                                    <span class="text-muted">25 Ağustos 2025</span>
+                                </div>
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-map-marker-alt text-primary me-2"></i>
+                                    <span class="text-muted">İstanbul</span>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-clock text-success me-2"></i>
+                                    <span class="text-muted">14:00-17:00</span>
+                                </div>
+                            </div>
+                            <h5 class="card-title">İklim Değişikliği ve Gençlik Atölyesi</h5>
+                            <p class="card-text flex-grow-1">Gençlerin iklim hareketine katılımı için interaktif atölye. İklim değişikliği konusunda farkındalık yaratmak ve gençlerin liderlik becerilerini geliştirmek amacıyla düzenlenen bu etkinliğe katılın.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-danger btn-sm">
+                                    <i class="fas fa-user-plus me-1"></i>Kaydol
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 event-card">
+                        <div class="card-img-wrapper">
+                            <img src="img/2.png" class="card-img-top" alt="Webinar" loading="lazy">
+                            <div class="card-img-overlay">
+                                <span class="badge bg-info">Online</span>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="event-meta mb-3">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-calendar text-info me-2"></i>
+                                    <span class="text-muted">5 Eylül 2025</span>
+                                </div>
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-globe text-primary me-2"></i>
+                                    <span class="text-muted">Online</span>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-clock text-success me-2"></i>
+                                    <span class="text-muted">19:00-20:30</span>
+                                </div>
+                            </div>
+                            <h5 class="card-title">Sürdürülebilir Yaşam Webinarı</h5>
+                            <p class="card-text flex-grow-1">Uzmanlarla birlikte sürdürülebilir yaşam pratikleri. Günlük yaşamda uygulayabileceğiniz çevre dostu alışkanlıklar ve sürdürülebilir yaşam tarzları hakkında bilgi edinin.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-outline-info btn-sm">
+                                    <i class="fas fa-video me-1"></i>Katıl
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-info-circle text-primary me-3"></i>
+                Hakkımızda
+            </h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="about-card">
+                        <div class="about-icon mb-4">
+                            <i class="fas fa-bullseye text-primary fa-3x"></i>
+                        </div>
+                    <h4>Misyonumuz</h4>
+                    <p>ClimateGuard, iklim değişikliğiyle mücadelede bilgi ve eylem gücünü bir araya getiren bir platformdur. Amacımız, bireyleri bilinçlendirmek, harekete geçirmek ve sürdürülebilir bir gelecek için topluluk oluşturmaktır.</p>
+                        <p>Her gün milyonlarca insanın iklim değişikliği konusunda bilinçlenmesine ve harekete geçmesine yardımcı oluyoruz. Çünkü inanıyoruz ki, küçük değişiklikler büyük farklar yaratır.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="about-card">
+                        <div class="about-icon mb-4">
+                            <i class="fas fa-phone text-success fa-3x"></i>
+                        </div>
+                    <h4>İletişim</h4>
+                        <div class="contact-info">
+                            <div class="contact-item mb-3">
+                                <i class="fas fa-envelope text-primary me-3"></i>
+                                <span>info@climateguard.org</span>
+                            </div>
+                            <div class="contact-item mb-3">
+                                <i class="fas fa-phone text-success me-3"></i>
+                                <span>+90 212 555 0123</span>
+                            </div>
+                            <div class="contact-item mb-3">
+                                <i class="fas fa-map-marker-alt text-danger me-3"></i>
+                                <span>İstanbul, Türkiye</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-clock text-info me-3"></i>
+                                <span>Pazartesi - Cuma: 09:00 - 18:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Giriş Yap</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">E-posta</label>
+                        <input type="email" class="form-control" placeholder="E-posta">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Şifre</label>
+                        <input type="password" class="form-control" placeholder="Şifre">
+                    </div>
+                    <button class="btn btn-primary w-100">Giriş Yap</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Kayıt Ol</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">Ad Soyad</label>
+                        <input type="text" class="form-control" placeholder="Ad Soyad">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">E-posta</label>
+                        <input type="email" class="form-control" placeholder="E-posta">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Şifre</label>
+                        <input type="password" class="form-control" placeholder="Şifre">
+                    </div>
+                    <button class="btn btn-primary w-100">Kayıt Ol</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COP29 News Detail Modal -->
+    <div class="modal fade" id="cop29NewsModal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h4 class="modal-title">
+                        <i class="fas fa-newspaper me-2"></i>
+                        COP29 Zirvesi'nde Tarihi Anlaşma
+                    </h4>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- News Header -->
+                    <div class="news-header mb-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <div class="news-meta mb-3">
+                                    <span class="badge bg-primary me-2">Güncel</span>
+                                    <span class="badge bg-secondary me-2">Küresel</span>
+                                    <span class="badge bg-success me-2">COP29</span>
+                                    <small class="text-muted ms-3">
+                                        <i class="fas fa-calendar me-1"></i>12 Ağustos 2025
+                                    </small>
+                                    <small class="text-muted ms-3">
+                                        <i class="fas fa-user me-1"></i>İklim Haberleri
+                                    </small>
+                                </div>
+                                <h2 class="news-title">COP29 Zirvesi'nde Tarihi Anlaşma: Karbon Emisyonları %50 Azaltılacak</h2>
+                                <p class="news-subtitle text-muted">Dünya liderleri, iklim değişikliğiyle mücadelede önemli bir dönüm noktası olarak görülen tarihi anlaşmaya imza attı.</p>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <img src="https://via.placeholder.com/400x200?text=COP29+Zirvesi" class="img-fluid rounded" alt="COP29 Zirvesi" style="max-width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- News Content -->
+                    <div class="news-content">
+                        <div class="row">
+                            <div class="col-lg-8">
+                                <!-- Main Article -->
+                                <article class="main-article">
+                                    <div class="article-section mb-4">
+                                        <h3>Anlaşmanın Detayları</h3>
+                                        <p>COP29 Zirvesi'nde bir araya gelen dünya liderleri, karbon emisyonlarını 2030 yılına kadar %50 azaltma konusunda tarihi bir anlaşmaya imza attı. Bu anlaşma, Paris İklim Anlaşması'ndan bu yana iklim değişikliğiyle mücadelede atılan en önemli adım olarak değerlendiriliyor.</p>
+                                        
+                                        <div class="alert alert-info">
+                                            <h5><i class="fas fa-info-circle me-2"></i>Önemli Noktalar</h5>
+                                            <ul class="mb-0">
+                                                <li><strong>Hedef:</strong> 2030'a kadar karbon emisyonlarında %50 azalma</li>
+                                                <li><strong>Katılımcı Ülke Sayısı:</strong> 195 ülke</li>
+                                                <li><strong>Finansman:</strong> Gelişmekte olan ülkelere 100 milyar dolar yıllık destek</li>
+                                                <li><strong>Denetim:</strong> Bağımsız uluslararası kuruluşlar tarafından yıllık raporlama</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Anlaşmanın Önemi</h3>
+                                        <p>Bu anlaşma, iklim değişikliğinin en kötü etkilerini önlemek için kritik öneme sahip. Bilim insanları, küresel sıcaklık artışını 1.5°C ile sınırlamak için bu tür kararlı adımların gerekli olduğunu vurguluyor.</p>
+                                        
+                                        <div class="row mt-3">
+                                            <div class="col-md-6">
+                                                <div class="impact-card text-center p-3 border rounded">
+                                                    <i class="fas fa-thermometer-half text-danger fa-2x mb-2"></i>
+                                                    <h5>Sıcaklık Kontrolü</h5>
+                                                    <p class="small">1.5°C hedefi korunacak</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="impact-card text-center p-3 border rounded">
+                                                    <i class="fas fa-leaf text-success fa-2x mb-2"></i>
+                                                    <h5>Emisyon Azalımı</h5>
+                                                    <p class="small">%50 azalma hedefi</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Ülke Taahhütleri</h3>
+                                        <p>Anlaşmaya imza atan ülkeler, kendi ulusal iklim planlarını (NDC'ler) güncelleyecek ve daha iddialı hedefler belirleyecek. Gelişmiş ülkeler, gelişmekte olan ülkelere teknoloji transferi ve finansman konusunda destek sağlayacak.</p>
+                                        
+                                        <div class="table-responsive">
+                                            <table class="table table-striped">
+                                                <thead class="table-dark">
+                                                    <tr>
+                                                        <th>Ülke Grubu</th>
+                                                        <th>Emisyon Azalım Hedefi</th>
+                                                        <th>Finansman Taahhüdü</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>G7 Ülkeleri</td>
+                                                        <td>%55-60</td>
+                                                        <td>Yüksek</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>G20 Ülkeleri</td>
+                                                        <td>%45-50</td>
+                                                        <td>Orta</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Gelişmekte Olan Ülkeler</td>
+                                                        <td>%30-40</td>
+                                                        <td>Düşük</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Uzman Görüşleri</h3>
+                                        <div class="expert-opinions">
+                                            <div class="expert-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="expert-avatar me-3">
+                                                        <i class="fas fa-user-tie text-primary fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Prof. Dr. Maria Rodriguez</h6>
+                                                        <small class="text-muted">İklim Bilimi Uzmanı, MIT</small>
+                                                        <p class="mt-2 mb-0">"Bu anlaşma, iklim değişikliğiyle mücadelede gerçek bir dönüm noktası. Ancak başarı için tüm ülkelerin taahhütlerini yerine getirmesi kritik."</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="expert-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="expert-avatar me-3">
+                                                        <i class="fas fa-user-tie text-success fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Dr. Ahmed Hassan</h6>
+                                                        <small class="text-muted">Sürdürülebilir Kalkınma Uzmanı, BM</small>
+                                                        <p class="mt-2 mb-0">"Gelişmekte olan ülkeler için sağlanan finansman desteği, adil bir geçiş süreci sağlayacak."</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Sonraki Adımlar</h3>
+                                        <p>Anlaşmanın imzalanmasının ardından, ülkelerin önümüzdeki aylarda kendi ulusal iklim planlarını güncellemeleri bekleniyor. COP30'da bu planların gözden geçirilmesi ve gerekirse daha iddialı hedefler belirlenmesi planlanıyor.</p>
+                                        
+                                        <div class="timeline">
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-primary rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>Eylül 2025:</strong> Ülkelerin NDC güncellemelerini sunması
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-success rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>Aralık 2025:</strong> İlk yıllık ilerleme raporları
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-warning rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>Kasım 2026:</strong> COP30'da hedeflerin gözden geçirilmesi
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Sidebar -->
+                            <div class="col-lg-4">
+                                <div class="news-sidebar">
+                                    <!-- Related News -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-link me-2"></i>
+                                            İlgili Haberler
+                                        </h5>
+                                        <div class="related-news">
+                                            <div class="related-news-item d-flex mb-3 p-2 border rounded">
+                                                <img src="https://via.placeholder.com/80x60?text=Haber" class="me-3 rounded" alt="İlgili Haber" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Yenilenebilir Enerji Yatırımları Artıyor</h6>
+                                                    <small class="text-muted">10 Ağustos 2025</small>
+                                                </div>
+                                            </div>
+                                            <div class="related-news-item d-flex mb-3 p-2 border rounded">
+                                                <img src="https://via.placeholder.com/80x60?text=Haber" class="me-3 rounded" alt="İlgili Haber" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Karbon Fiyatlandırma Sistemi</h6>
+                                                    <small class="text-muted">8 Ağustos 2025</small>
+                                                </div>
+                                            </div>
+                                            <div class="related-news-item d-flex mb-3 p-2 border rounded">
+                                                <img src="https://via.placeholder.com/80x60?text=Haber" class="me-3 rounded" alt="İlgili Haber" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">İklim Finansmanı Rehberi</h6>
+                                                    <small class="text-muted">5 Ağustos 2025</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Quick Stats -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-chart-bar me-2"></i>
+                                            Hızlı İstatistikler
+                                        </h5>
+                                        <div class="quick-stats">
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Küresel Sıcaklık Artışı</span>
+                                                <strong class="text-danger">1.1°C</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>CO₂ Konsantrasyonu</span>
+                                                <strong class="text-warning">420 ppm</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Deniz Seviyesi Yükselişi</span>
+                                                <strong class="text-info">23 cm</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded">
+                                                <span>Buzul Kaybı</span>
+                                                <strong class="text-secondary">267 Gt/yıl</strong>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Share Buttons -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-share-alt me-2"></i>
+                                            Paylaş
+                                        </h5>
+                                        <div class="share-buttons">
+                                            <button class="btn btn-primary btn-sm me-2 mb-2">
+                                                <i class="fab fa-facebook me-1"></i>Facebook
+                                            </button>
+                                            <button class="btn btn-info btn-sm me-2 mb-2">
+                                                <i class="fab fa-twitter me-1"></i>Twitter
+                                            </button>
+                                            <button class="btn btn-success btn-sm me-2 mb-2">
+                                                <i class="fab fa-whatsapp me-1"></i>WhatsApp
+                                            </button>
+                                            <button class="btn btn-secondary btn-sm mb-2">
+                                                <i class="fas fa-link me-1"></i>Kopyala
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Newsletter Signup -->
+                                    <div class="sidebar-section">
+                                        <div class="card bg-light">
+                                            <div class="card-body text-center">
+                                                <i class="fas fa-envelope text-primary fa-2x mb-3"></i>
+                                                <h6>İklim Haberlerini Takip Edin</h6>
+                                                <p class="small text-muted">Güncel iklim değişikliği haberlerini e-posta ile alın</p>
+                                                <div class="input-group mb-3">
+                                                    <input type="email" class="form-control form-control-sm" placeholder="E-posta adresiniz">
+                                                    <button class="btn btn-primary btn-sm" type="button">
+                                                        <i class="fas fa-paper-plane"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        <i class="fas fa-times me-1"></i>Kapat
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                        <i class="fas fa-bookmark me-1"></i>Kaydet
+                    </button>
+                    <button type="button" class="btn btn-success">
+                        <i class="fas fa-print me-1"></i>Yazdır
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Solar Technology News Detail Modal -->
+    <div class="modal fade" id="solarTechNewsModal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h4 class="modal-title">
+                        <i class="fas fa-solar-panel me-2"></i>
+                        Yeni Nesil Güneş Panelleri %30 Daha Verimli
+                    </h4>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- News Header -->
+                    <div class="news-header mb-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <div class="news-meta mb-3">
+                                    <span class="badge bg-success me-2">Teknoloji</span>
+                                    <span class="badge bg-primary me-2">Güneş Enerjisi</span>
+                                    <span class="badge bg-warning me-2">Araştırma</span>
+                                    <small class="text-muted ms-3">
+                                        <i class="fas fa-calendar me-1"></i>10 Ağustos 2025
+                                    </small>
+                                    <small class="text-muted ms-3">
+                                        <i class="fas fa-user me-1"></i>İklim Teknolojileri
+                                    </small>
+                                </div>
+                                <h2 class="news-title">Yeni Nesil Güneş Panelleri %30 Daha Verimli: Yenilenebilir Enerji Maliyetleri Düşüyor</h2>
+                                <p class="news-subtitle text-muted">Bilim insanları, güneş enerjisi teknolojisinde devrim yaratacak yeni bir buluş gerçekleştirdi. Bu gelişme, temiz enerji maliyetlerini önemli ölçüde azaltacak.</p>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <img src="img/panel.png" class="img-fluid rounded" alt="Yeni Nesil Güneş Panelleri" style="max-width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- News Content -->
+                    <div class="news-content">
+                        <div class="row">
+                            <div class="col-lg-8">
+                                <!-- Main Article -->
+                                <article class="main-article">
+                                    <div class="article-section mb-4">
+                                        <h3>Teknolojik Buluşun Detayları</h3>
+                                        <p>Uluslararası bir araştırma ekibi, geleneksel güneş panellerinden %30 daha verimli yeni nesil fotovoltaik teknoloji geliştirdi. Bu buluş, perovskite ve silikon tabanlı hibrit hücre teknolojisi kullanarak güneş ışığını elektriğe dönüştürme oranını önemli ölçüde artırıyor.</p>
+                                        
+                                        <div class="alert alert-success">
+                                            <h5><i class="fas fa-lightbulb me-2"></i>Teknolojik Özellikler</h5>
+                                            <ul class="mb-0">
+                                                <li><strong>Verimlilik Artışı:</strong> %30 daha yüksek enerji üretimi</li>
+                                                <li><strong>Maliyet Azalımı:</strong> %25 daha düşük üretim maliyeti</li>
+                                                <li><strong>Dayanıklılık:</strong> 25 yıl garanti süresi</li>
+                                                <li><strong>Çevre Dostu:</strong> %100 geri dönüştürülebilir malzemeler</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Teknolojinin Çalışma Prensibi</h3>
+                                        <p>Yeni teknoloji, çok katmanlı hücre yapısı kullanarak güneş spektrumunun farklı dalga boylarını daha etkili bir şekilde yakalıyor. Üst katmanda perovskite malzeme kısa dalga boylu ışığı, alt katmanda ise silikon uzun dalga boylu ışığı emiyor.</p>
+                                        
+                                        <div class="row mt-3">
+                                            <div class="col-md-6">
+                                                <div class="tech-card text-center p-3 border rounded">
+                                                    <i class="fas fa-layer-group text-primary fa-2x mb-2"></i>
+                                                    <h5>Çok Katmanlı Yapı</h5>
+                                                    <p class="small">Perovskite + Silikon hibrit teknoloji</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="tech-card text-center p-3 border rounded">
+                                                    <i class="fas fa-tachometer-alt text-success fa-2x mb-2"></i>
+                                                    <h5>Yüksek Verimlilik</h5>
+                                                    <p class="small">%30 daha fazla enerji üretimi</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Ekonomik Etkiler</h3>
+                                        <p>Bu teknolojik gelişme, güneş enerjisi maliyetlerini önemli ölçüde düşürecek. Araştırmacılar, yeni panellerin 5 yıl içinde ticari olarak kullanılabilir hale geleceğini ve enerji fiyatlarında %20-30 düşüş sağlayacağını öngörüyor.</p>
+                                        
+                                        <div class="table-responsive">
+                                            <table class="table table-striped">
+                                                <thead class="table-success">
+                                                    <tr>
+                                                        <th>Maliyet Kalemi</th>
+                                                        <th>Mevcut Durum</th>
+                                                        <th>Yeni Teknoloji</th>
+                                                        <th>Tasarruf</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>Panel Üretimi</td>
+                                                        <td>100$</td>
+                                                        <td>75$</td>
+                                                        <td class="text-success">%25</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Kurulum</td>
+                                                        <td>50$</td>
+                                                        <td>40$</td>
+                                                        <td class="text-success">%20</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Bakım</td>
+                                                        <td>20$</td>
+                                                        <td>15$</td>
+                                                        <td class="text-success">%25</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Toplam</td>
+                                                        <td>170$</td>
+                                                        <td>130$</td>
+                                                        <td class="text-success">%24</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Araştırma Ekibi ve Kurumlar</h3>
+                                        <div class="research-team">
+                                            <div class="team-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="team-avatar me-3">
+                                                        <i class="fas fa-university text-primary fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">MIT Enerji Araştırma Laboratuvarı</h6>
+                                                        <small class="text-muted">Ana Araştırma Merkezi</small>
+                                                        <p class="mt-2 mb-0">Perovskite malzeme geliştirme ve test süreçlerinde öncü rol oynadı.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="team-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="team-avatar me-3">
+                                                        <i class="fas fa-microscope text-success fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Stanford Üniversitesi</h6>
+                                                        <small class="text-muted">Hibrit Hücre Teknolojisi</small>
+                                                        <p class="mt-2 mb-0">Çok katmanlı hücre yapısının geliştirilmesinde kritik katkı sağladı.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="team-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="team-avatar me-3">
+                                                        <i class="fas fa-industry text-warning fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Fraunhofer Enstitüsü</h6>
+                                                        <small class="text-muted">Endüstriyel Uygulama</small>
+                                                        <p class="mt-2 mb-0">Ticari üretim süreçlerinin geliştirilmesinde destek sağladı.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Çevresel Etkiler</h3>
+                                        <p>Yeni teknoloji sadece ekonomik değil, aynı zamanda çevresel açıdan da büyük avantajlar sağlıyor. Daha verimli paneller, aynı enerji üretimi için daha az alan kullanımı gerektiriyor ve karbon ayak izini azaltıyor.</p>
+                                        
+                                        <div class="row mt-3">
+                                            <div class="col-md-4">
+                                                <div class="impact-card text-center p-3 border rounded">
+                                                    <i class="fas fa-leaf text-success fa-2x mb-2"></i>
+                                                    <h6>Karbon Azalımı</h6>
+                                                    <p class="small text-success">%30 daha az CO₂</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="impact-card text-center p-3 border rounded">
+                                                    <i class="fas fa-map-marked-alt text-primary fa-2x mb-2"></i>
+                                                    <h6>Alan Tasarrufu</h6>
+                                                    <p class="small text-primary">%25 daha az alan</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="impact-card text-center p-3 border rounded">
+                                                    <i class="fas fa-recycle text-info fa-2x mb-2"></i>
+                                                    <h6>Geri Dönüşüm</h6>
+                                                    <p class="small text-info">%100 geri dönüştürülebilir</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Gelecek Planları ve Zaman Çizelgesi</h3>
+                                        <p>Araştırma ekibi, teknolojinin ticari uygulamaya geçişi için detaylı bir yol haritası hazırladı. Önümüzdeki yıllarda büyük ölçekli üretim ve global pazara sunum planlanıyor.</p>
+                                        
+                                        <div class="timeline">
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-success rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>2025 Sonu:</strong> Pilot üretim tesisinin kurulması
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-primary rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>2026:</strong> İlk ticari üretim ve test satışları
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-warning rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>2027:</strong> Büyük ölçekli üretim ve global pazara sunum
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-info rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>2030:</strong> Hedef: Dünya enerji üretiminin %15'i
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Uzman Görüşleri</h3>
+                                        <div class="expert-opinions">
+                                            <div class="expert-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="expert-avatar me-3">
+                                                        <i class="fas fa-user-tie text-success fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Prof. Dr. Sarah Chen</h6>
+                                                        <small class="text-muted">MIT Enerji Araştırma Direktörü</small>
+                                                        <p class="mt-2 mb-0">"Bu teknoloji, güneş enerjisinde gerçek bir devrim yaratacak. %30 verimlilik artışı, temiz enerji maliyetlerini dramatik şekilde düşürecek."</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="expert-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="expert-avatar me-3">
+                                                        <i class="fas fa-user-tie text-primary fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Dr. Michael Rodriguez</h6>
+                                                        <small class="text-muted">Stanford Üniversitesi Fizik Bölümü</small>
+                                                        <p class="mt-2 mb-0">"Hibrit hücre teknolojisi, güneş spektrumunun tamamını kullanarak verimliliği maksimize ediyor. Bu, enerji sektöründe oyun değiştirici bir gelişme."</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Sidebar -->
+                            <div class="col-lg-4">
+                                <div class="news-sidebar">
+                                    <!-- Related News -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-link me-2"></i>
+                                            İlgili Teknolojiler
+                                        </h5>
+                                        <div class="related-news">
+                                            <div class="related-news-item d-flex mb-3 p-2 border rounded">
+                                                <img src="https://via.placeholder.com/80x60?text=Teknoloji" class="me-3 rounded" alt="İlgili Teknoloji" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Rüzgar Enerjisinde Yeni Tasarım</h6>
+                                                    <small class="text-muted">8 Ağustos 2025</small>
+                                                </div>
+                                            </div>
+                                            <div class="related-news-item d-flex mb-3 p-2 border rounded">
+                                                <img src="https://via.placeholder.com/80x60?text=Teknoloji" class="me-3 rounded" alt="İlgili Teknoloji" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Hidrojen Enerji Depolama</h6>
+                                                    <small class="text-muted">5 Ağustos 2025</small>
+                                                </div>
+                                            </div>
+                                            <div class="related-news-item d-flex mb-3 p-2 border rounded">
+                                                <img src="https://via.placeholder.com/80x60?text=Teknoloji" class="me-3 rounded" alt="İlgili Teknoloji" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Jeotermal Enerji Teknolojisi</h6>
+                                                    <small class="text-muted">3 Ağustos 2025</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Technology Stats -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-chart-line me-2"></i>
+                                            Teknoloji İstatistikleri
+                                        </h5>
+                                        <div class="tech-stats">
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Mevcut Verimlilik</span>
+                                                <strong class="text-warning">%22</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Yeni Teknoloji</span>
+                                                <strong class="text-success">%28.6</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Maliyet Düşüşü</span>
+                                                <strong class="text-primary">%24</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded">
+                                                <span>Üretim Süresi</span>
+                                                <strong class="text-info">2-3 yıl</strong>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Investment Opportunities -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-chart-pie me-2"></i>
+                                            Yatırım Fırsatları
+                                        </h5>
+                                        <div class="investment-info">
+                                            <div class="alert alert-info">
+                                                <h6><i class="fas fa-info-circle me-2"></i>Yatırım Potansiyeli</h6>
+                                                <p class="small mb-2">Bu teknoloji, güneş enerjisi sektöründe büyük yatırım fırsatları sunuyor.</p>
+                                                <ul class="small mb-0">
+                                                    <li>Yüksek getiri potansiyeli</li>
+                                                    <li>Sürdürülebilir büyüme</li>
+                                                    <li>Global pazar erişimi</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Share Buttons -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-share-alt me-2"></i>
+                                            Paylaş
+                                        </h5>
+                                        <div class="share-buttons">
+                                            <button class="btn btn-primary btn-sm me-2 mb-2">
+                                                <i class="fab fa-facebook me-1"></i>Facebook
+                                            </button>
+                                            <button class="btn btn-info btn-sm me-2 mb-2">
+                                                <i class="fab fa-twitter me-1"></i>Twitter
+                                            </button>
+                                            <button class="btn btn-success btn-sm me-2 mb-2">
+                                                <i class="fab fa-linkedin me-1"></i>LinkedIn
+                                            </button>
+                                            <button class="btn btn-secondary btn-sm mb-2">
+                                                <i class="fas fa-link me-1"></i>Kopyala
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Newsletter Signup -->
+                                    <div class="sidebar-section">
+                                        <div class="card bg-light">
+                                            <div class="card-body text-center">
+                                                <i class="fas fa-solar-panel text-success fa-2x mb-3"></i>
+                                                <h6>Teknoloji Haberlerini Takip Edin</h6>
+                                                <p class="small text-muted">Güncel enerji teknolojisi gelişmelerini e-posta ile alın</p>
+                                                <div class="input-group mb-3">
+                                                    <input type="email" class="form-control form-control-sm" placeholder="E-posta adresiniz">
+                                                    <button class="btn btn-success btn-sm" type="button">
+                                                        <i class="fas fa-paper-plane"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        <i class="fas fa-times me-1"></i>Kapat
+                    </button>
+                    <button type="button" class="btn btn-success">
+                        <i class="fas fa-bookmark me-1"></i>Kaydet
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                        <i class="fas fa-print me-1"></i>Yazdır
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Turkey Renewable Energy News Detail Modal -->
+    <div class="modal fade" id="turkeyEnergyNewsModal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header bg-info text-white">
+                    <h4 class="modal-title">
+                        <i class="fas fa-leaf me-2"></i>
+                        Türkiye'de Yenilenebilir Enerji %60'a Ulaştı
+                    </h4>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- News Header -->
+                    <div class="news-header mb-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <div class="news-meta mb-3">
+                                    <span class="badge bg-info me-2">Türkiye</span>
+                                    <span class="badge bg-success me-2">Yenilenebilir Enerji</span>
+                                    <span class="badge bg-primary me-2">Başarı</span>
+                                    <small class="text-muted ms-3">
+                                        <i class="fas fa-calendar me-1"></i>8 Ağustos 2025
+                                    </small>
+                                    <small class="text-muted ms-3">
+                                        <i class="fas fa-user me-1"></i>Enerji Bakanlığı
+                                    </small>
+                                </div>
+                                <h2 class="news-title">Türkiye'de Yenilenebilir Enerji %60'a Ulaştı: Sürdürülebilir Enerji Hedeflerinde Önemli Dönüm Noktası</h2>
+                                <p class="news-subtitle text-muted">Enerji Bakanlığı'nın açıkladığı güncel verilere göre, Türkiye'de yenilenebilir enerji payı %60 seviyesine ulaşarak tarihi bir rekor kırdı.</p>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <img src="img/enerji.jpg" class="img-fluid rounded" alt="Türkiye Yenilenebilir Enerji" style="max-width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- News Content -->
+                    <div class="news-content">
+                        <div class="row">
+                            <div class="col-lg-8">
+                                <!-- Main Article -->
+                                <article class="main-article">
+                                    <div class="article-section mb-4">
+                                        <h3>Enerji Dönüşümünde Tarihi Başarı</h3>
+                                        <p>Enerji Bakanlığı'nın açıkladığı verilere göre, Türkiye'de yenilenebilir enerji payı %60 seviyesine ulaşarak tarihi bir rekor kırdı. Bu başarı, sürdürülebilir enerji hedeflerine ulaşmada önemli bir dönüm noktası olarak değerlendiriliyor.</p>
+                                        
+                                        <div class="alert alert-info">
+                                            <h5><i class="fas fa-chart-line me-2"></i>Önemli Veriler</h5>
+                                            <ul class="mb-0">
+                                                <li><strong>Yenilenebilir Enerji Payı:</strong> %60 (Önceki yıl: %52)</li>
+                                                <li><strong>Toplam Kurulu Güç:</strong> 105 GW</li>
+                                                <li><strong>Yenilenebilir Kurulu Güç:</strong> 63 GW</li>
+                                                <li><strong>Karbon Emisyon Azalımı:</strong> %18</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Yenilenebilir Enerji Kaynakları Dağılımı</h3>
+                                        <p>Türkiye'de yenilenebilir enerji üretiminde hidroelektrik, rüzgar, güneş ve jeotermal enerji kaynakları önemli paya sahip. Her bir kaynak türünde önemli gelişmeler kaydedildi.</p>
+                                        
+                                        <div class="row mt-3">
+                                            <div class="col-md-6">
+                                                <div class="energy-source-card text-center p-3 border rounded mb-3">
+                                                    <i class="fas fa-water text-primary fa-2x mb-2"></i>
+                                                    <h5>Hidroelektrik</h5>
+                                                    <p class="small text-primary">%32 - 33.6 GW</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="energy-source-card text-center p-3 border rounded mb-3">
+                                                    <i class="fas fa-wind text-success fa-2x mb-2"></i>
+                                                    <h5>Rüzgar Enerjisi</h5>
+                                                    <p class="small text-success">%12 - 12.6 GW</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="energy-source-card text-center p-3 border rounded mb-3">
+                                                    <i class="fas fa-solar-panel text-warning fa-2x mb-2"></i>
+                                                    <h5>Güneş Enerjisi</h5>
+                                                    <p class="small text-warning">%10 - 10.5 GW</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="energy-source-card text-center p-3 border rounded mb-3">
+                                                    <i class="fas fa-fire text-danger fa-2x mb-2"></i>
+                                                    <h5>Jeotermal</h5>
+                                                    <p class="small text-danger">%6 - 6.3 GW</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Bölgesel Dağılım ve Yatırımlar</h3>
+                                        <p>Yenilenebilir enerji yatırımları Türkiye genelinde dengeli bir şekilde dağıtılıyor. Her bölgede kendi doğal kaynaklarına uygun enerji projeleri geliştiriliyor.</p>
+                                        
+                                        <div class="table-responsive">
+                                            <table class="table table-striped">
+                                                <thead class="table-info">
+                                                    <tr>
+                                                        <th>Bölge</th>
+                                                        <th>Öne Çıkan Enerji Kaynağı</th>
+                                                        <th>Kurulu Güç</th>
+                                                        <th>Yatırım Miktarı</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>Ege Bölgesi</td>
+                                                        <td>Rüzgar + Jeotermal</td>
+                                                        <td>15.2 GW</td>
+                                                        <td>18.5 Milyar TL</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Akdeniz Bölgesi</td>
+                                                        <td>Güneş Enerjisi</td>
+                                                        <td>12.8 GW</td>
+                                                        <td>15.2 Milyar TL</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Doğu Anadolu</td>
+                                                        <td>Hidroelektrik</td>
+                                                        <td>18.5 GW</td>
+                                                        <td>22.1 Milyar TL</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Karadeniz Bölgesi</td>
+                                                        <td>Hidroelektrik</td>
+                                                        <td>16.7 GW</td>
+                                                        <td>19.8 Milyar TL</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Ekonomik ve Çevresel Faydalar</h3>
+                                        <p>Yenilenebilir enerjiye geçiş, Türkiye'ye hem ekonomik hem de çevresel açıdan önemli faydalar sağlıyor. Enerji ithalatı azalırken, istihdam alanları genişliyor.</p>
+                                        
+                                        <div class="row mt-3">
+                                            <div class="col-md-4">
+                                                <div class="benefit-card text-center p-3 border rounded">
+                                                    <i class="fas fa-dollar-sign text-success fa-2x mb-2"></i>
+                                                    <h6>Ekonomik Tasarruf</h6>
+                                                    <p class="small text-success">Yıllık 8.5 Milyar $</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="benefit-card text-center p-3 border rounded">
+                                                    <i class="fas fa-users text-primary fa-2x mb-2"></i>
+                                                    <h6>İstihdam</h6>
+                                                    <p class="small text-primary">125,000+ Kişi</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="benefit-card text-center p-3 border rounded">
+                                                    <i class="fas fa-leaf text-info fa-2x mb-2"></i>
+                                                    <h6>CO₂ Azalımı</h6>
+                                                    <p class="small text-info">45 Milyon Ton</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Gelecek Hedefleri ve Projeler</h3>
+                                        <p>Enerji Bakanlığı, 2030 yılına kadar yenilenebilir enerji payını %75'e çıkarmayı hedefliyor. Bu hedef doğrultusunda yeni projeler ve yatırımlar planlanıyor.</p>
+                                        
+                                        <div class="timeline">
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-info rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>2025 Sonu:</strong> %65 yenilenebilir enerji hedefi
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-success rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>2027:</strong> %70 yenilenebilir enerji hedefi
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-primary rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>2030:</strong> %75 yenilenebilir enerji hedefi
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="alert alert-success mt-3">
+                                            <h6><i class="fas fa-lightbulb me-2"></i>Yeni Projeler</h6>
+                                            <ul class="mb-0">
+                                                <li><strong>Güneş Enerjisi:</strong> 5 GW ek kapasite</li>
+                                                <li><strong>Rüzgar Enerjisi:</strong> 3 GW ek kapasite</li>
+                                                <li><strong>Hidroelektrik:</strong> 2 GW ek kapasite</li>
+                                                <li><strong>Jeotermal:</strong> 500 MW ek kapasite</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="article-section mb-4">
+                                        <h3>Uzman Görüşleri</h3>
+                                        <div class="expert-opinions">
+                                            <div class="expert-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="expert-avatar me-3">
+                                                        <i class="fas fa-user-tie text-info fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Prof. Dr. Mehmet Özkan</h6>
+                                                        <small class="text-muted">Enerji Sistemleri Uzmanı, ODTÜ</small>
+                                                        <p class="mt-2 mb-0">"Türkiye'nin %60 yenilenebilir enerji hedefine ulaşması, enerji güvenliği ve sürdürülebilirlik açısından büyük önem taşıyor. Bu başarı, diğer ülkelere de örnek olacak."</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="expert-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="expert-avatar me-3">
+                                                        <i class="fas fa-user-tie text-success fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Dr. Ayşe Demir</h6>
+                                                        <small class="text-muted">Sürdürülebilir Kalkınma Uzmanı</small>
+                                                        <p class="mt-2 mb-0">"Yenilenebilir enerji yatırımları, sadece enerji üretiminde değil, istihdam ve teknoloji transferinde de önemli katkılar sağlıyor."</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Sidebar -->
+                            <div class="col-lg-4">
+                                <div class="news-sidebar">
+                                    <!-- Related News -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-link me-2"></i>
+                                            İlgili Haberler
+                                        </h5>
+                                        <div class="related-news">
+                                            <div class="related-news-item d-flex mb-3 p-2 border rounded">
+                                                <img src="img/panel.png" class="me-3 rounded" alt="İlgili Haber" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Güneş Panelleri %30 Daha Verimli</h6>
+                                                    <small class="text-muted">10 Ağustos 2025</small>
+                                                </div>
+                                            </div>
+                                            <div class="related-news-item d-flex mb-3 p-2 border rounded">
+                                                <img src="img/cop.jpeg" class="me-3 rounded" alt="İlgili Haber" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">COP29'da Tarihi Anlaşma</h6>
+                                                    <small class="text-muted">12 Ağustos 2025</small>
+                                                </div>
+                                            </div>
+                                            <div class="related-news-item d-flex mb-3 p-2 border rounded">
+                                                <img src="img/enerji.jpg" class="me-3 rounded" alt="İlgili Haber" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Enerji Verimliliği Projeleri</h6>
+                                                    <small class="text-muted">5 Ağustos 2025</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Energy Statistics -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-chart-pie me-2"></i>
+                                            Enerji İstatistikleri
+                                        </h5>
+                                        <div class="energy-stats">
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Toplam Kurulu Güç</span>
+                                                <strong class="text-primary">105 GW</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Yenilenebilir Payı</span>
+                                                <strong class="text-success">%60</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Fosil Yakıt Payı</span>
+                                                <strong class="text-warning">%40</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded">
+                                                <span>Yıllık Büyüme</span>
+                                                <strong class="text-info">%8</strong>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Investment Opportunities -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-chart-line me-2"></i>
+                                            Yatırım Fırsatları
+                                        </h5>
+                                        <div class="investment-info">
+                                            <div class="alert alert-success">
+                                                <h6><i class="fas fa-info-circle me-2"></i>Yenilenebilir Enerji</h6>
+                                                <p class="small mb-2">Türkiye'de yenilenebilir enerji sektöründe büyük yatırım fırsatları bulunuyor.</p>
+                                                <ul class="small mb-0">
+                                                    <li>Devlet teşvikleri</li>
+                                                    <li>Yüksek getiri potansiyeli</li>
+                                                    <li>Sürdürülebilir büyüme</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Share Buttons -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-share-alt me-2"></i>
+                                            Paylaş
+                                        </h5>
+                                        <div class="share-buttons">
+                                            <button class="btn btn-primary btn-sm me-2 mb-2">
+                                                <i class="fab fa-facebook me-1"></i>Facebook
+                                            </button>
+                                            <button class="btn btn-info btn-sm me-2 mb-2">
+                                                <i class="fab fa-twitter me-1"></i>Twitter
+                                            </button>
+                                            <button class="btn btn-success btn-sm me-2 mb-2">
+                                                <i class="fab fa-whatsapp me-1"></i>WhatsApp
+                                            </button>
+                                            <button class="btn btn-secondary btn-sm mb-2">
+                                                <i class="fas fa-link me-1"></i>Kopyala
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Newsletter Signup -->
+                                    <div class="sidebar-section">
+                                        <div class="card bg-light">
+                                            <div class="card-body text-center">
+                                                <i class="fas fa-leaf text-info fa-2x mb-3"></i>
+                                                <h6>Enerji Haberlerini Takip Edin</h6>
+                                                <p class="small text-muted">Güncel enerji ve yenilenebilir enerji gelişmelerini e-posta ile alın</p>
+                                                <div class="input-group mb-3">
+                                                    <input type="email" class="form-control form-control-sm" placeholder="E-posta adresiniz">
+                                                    <button class="btn btn-info btn-sm" type="button">
+                                                        <i class="fas fa-paper-plane"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        <i class="fas fa-times me-1"></i>Kapat
+                    </button>
+                    <button type="button" class="btn btn-info">
+                        <i class="fas fa-bookmark me-1"></i>Kaydet
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                        <i class="fas fa-print me-1"></i>Yazdır
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+    <!-- Energy Saving Solutions Detail Modal -->
+    <div class="modal fade" id="energySavingModal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h4 class="modal-title">
+                        <i class="fas fa-home me-2"></i>
+                        Evde Enerji Tasarrufu Rehberi
+                    </h4>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Header -->
+                    <div class="solution-header mb-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <div class="solution-meta mb-3">
+                                    <span class="badge bg-success me-2">%30 Tasarruf</span>
+                                    <span class="badge bg-primary me-2">Enerji</span>
+                                    <span class="badge bg-info me-2">Ev</span>
+                                    <small class="text-muted ms-3">
+                                        <i class="fas fa-clock me-1"></i>10 dk okuma
+                                    </small>
+                                </div>
+                                <h2 class="solution-title">Evde Enerji Tasarrufu: %30'a Kadar Elektrik Tüketimini Azaltın</h2>
+                                <p class="solution-subtitle text-muted">Basit ve etkili yöntemlerle evinizde enerji tasarrufu yapın, faturalarınızı düşürün ve çevreye katkıda bulunun.</p>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <img src="https://source.unsplash.com/400x200/?energy,saving" class="img-fluid rounded" alt="Evde Enerji Tasarrufu" style="max-width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Content -->
+                    <div class="solution-content">
+                        <div class="row">
+                            <div class="col-lg-8">
+                                <!-- Main Content -->
+                                <article class="main-content">
+                                    <div class="content-section mb-4">
+                                        <h3>🎯 Enerji Tasarrufunun Önemi</h3>
+                                        <p>Evde enerji tasarrufu yapmak sadece faturalarınızı düşürmekle kalmaz, aynı zamanda çevre korumasına da katkıda bulunur. %30 enerji tasarrufu ile yıllık ortalama 1,500 TL tasarruf edebilir ve 2.5 ton CO₂ emisyonunu önleyebilirsiniz.</p>
+                                        
+                                        <div class="alert alert-success">
+                                            <h5><i class="fas fa-lightbulb me-2"></i>Hızlı Başlangıç</h5>
+                                            <ul class="mb-0">
+                                                <li><strong>LED Ampuller:</strong> %80 daha az enerji tüketimi</li>
+                                                <li><strong>Akıllı Termostat:</strong> %15-20 ısıtma/soğutma tasarrufu</li>
+                                                <li><strong>Enerji Verimli Cihazlar:</strong> %25-30 daha az elektrik</li>
+                                                <li><strong>İzolasyon:</strong> %20 ısı kaybı önleme</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="content-section mb-4">
+                                        <h3>💡 Aydınlatma Tasarrufu</h3>
+                                        <p>Aydınlatma, ev enerji tüketiminin %15-20'sini oluşturur. LED teknolojisi ile bu oranı önemli ölçüde azaltabilirsiniz.</p>
+                                        
+                                        <div class="row mt-3">
+                                            <div class="col-md-6">
+                                                <div class="method-card text-center p-3 border rounded mb-3">
+                                                    <i class="fas fa-lightbulb text-warning fa-2x mb-2"></i>
+                                                    <h5>LED Ampuller</h5>
+                                                    <p class="small">Geleneksel ampullerden %80 daha verimli</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="method-card text-center p-3 border rounded mb-3">
+                                                    <i class="fas fa-motion-sensor text-success fa-2x mb-2"></i>
+                                                    <h5>Hareket Sensörleri</h5>
+                                                    <p class="small">Otomatik açma/kapama ile tasarruf</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="table-responsive mt-3">
+                                            <table class="table table-striped">
+                                                <thead class="table-success">
+                                                    <tr>
+                                                        <th>Ampul Türü</th>
+                                                        <th>Güç (W)</th>
+                                                        <th>Ömür (Saat)</th>
+                                                        <th>Yıllık Maliyet</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td>Geleneksel Ampul</td>
+                                                        <td>60W</td>
+                                                        <td>1,000</td>
+                                                        <td>180 TL</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Enerji Tasarruflu</td>
+                                                        <td>15W</td>
+                                                        <td>8,000</td>
+                                                        <td>45 TL</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>LED Ampul</td>
+                                                        <td>9W</td>
+                                                        <td>25,000</td>
+                                                        <td>27 TL</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+
+                                    <div class="content-section mb-4">
+                                        <h3>🌡️ Isıtma ve Soğutma Tasarrufu</h3>
+                                        <p>Isıtma ve soğutma sistemleri ev enerji tüketiminin %40-50'sini oluşturur. Akıllı termostatlar ve iyi izolasyon ile büyük tasarruflar elde edebilirsiniz.</p>
+                                        
+                                        <div class="row mt-3">
+                                            <div class="col-md-4">
+                                                <div class="method-card text-center p-3 border rounded mb-3">
+                                                    <i class="fas fa-thermometer-half text-danger fa-2x mb-2"></i>
+                                                    <h6>Akıllı Termostat</h6>
+                                                    <p class="small text-success">%15-20 tasarruf</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="method-card text-center p-3 border rounded mb-3">
+                                                    <i class="fas fa-home text-primary fa-2x mb-2"></i>
+                                                    <h6>İzolasyon</h6>
+                                                    <p class="small text-primary">%20 ısı kaybı önleme</p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="method-card text-center p-3 border rounded mb-3">
+                                                    <i class="fas fa-fan text-info fa-2x mb-2"></i>
+                                                    <h6>Programlı Sistem</h6>
+                                                    <p class="small text-info">%25 otomatik tasarruf</p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="alert alert-info">
+                                            <h6><i class="fas fa-info-circle me-2"></i>Akıllı Termostat Ayarları</h6>
+                                            <ul class="mb-0">
+                                                <li><strong>Sabah:</strong> 21°C (06:00-08:00)</li>
+                                                <li><strong>Gün:</strong> 18°C (08:00-17:00)</li>
+                                                <li><strong>Akşam:</strong> 21°C (17:00-22:00)</li>
+                                                <li><strong>Gece:</strong> 16°C (22:00-06:00)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <div class="content-section mb-4">
+                                        <h3>🔌 Elektrikli Cihazlar</h3>
+                                        <p>Ev aletleri ve elektronik cihazlar enerji tüketiminin önemli bir kısmını oluşturur. Enerji verimli cihazlar ve akıllı kullanım ile tasarruf edin.</p>
+                                        
+                                        <div class="row mt-3">
+                                            <div class="col-md-6">
+                                                <h6><i class="fas fa-refrigerator text-primary me-2"></i>Büyük Cihazlar</h6>
+                                                <ul>
+                                                    <li><strong>Buzdolabı:</strong> A+ sınıfı, %30 tasarruf</li>
+                                                    <li><strong>Çamaşır Makinesi:</strong> Soğuk su ile yıkama</li>
+                                                    <li><strong>Bulaşık Makinesi:</strong> Tam doldurma</li>
+                                                    <li><strong>Fırın:</strong> Mikrodalga alternatifi</li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <h6><i class="fas fa-plug text-warning me-2"></i>Küçük Cihazlar</h6>
+                                                <ul>
+                                                    <li><strong>Şarj Cihazları:</strong> Kullanım sonrası çekme</li>
+                                                    <li><strong>Bilgisayar:</strong> Uyku modu kullanımı</li>
+                                                    <li><strong>TV:</strong> Otomatik kapanma</li>
+                                                    <li><strong>Kahve Makinesi:</strong> Programlı çalışma</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="content-section mb-4">
+                                        <h3>📊 Tasarruf Hesaplayıcısı</h3>
+                                        <p>Ev tipinize ve mevcut cihazlarınıza göre potansiyel tasarrufunuzu hesaplayın.</p>
+                                        
+                                        <div class="row mt-3">
+                                            <div class="col-md-6">
+                                                <div class="savings-calculator p-3 border rounded">
+                                                    <h6><i class="fas fa-calculator text-success me-2"></i>Aylık Tasarruf</h6>
+                                                    <div class="mb-2">
+                                                        <label class="form-label">Mevcut Elektrik Faturası (TL)</label>
+                                                        <input type="number" class="form-control" placeholder="300" value="300">
+                                                    </div>
+                                                    <div class="mb-2">
+                                                        <label class="form-label">Uygulanacak Yöntemler</label>
+                                                        <select class="form-select">
+                                                            <option>Temel Tasarruf (%15)</option>
+                                                            <option>Orta Tasarruf (%25)</option>
+                                                            <option>Maksimum Tasarruf (%30)</option>
+                                                        </select>
+                                                    </div>
+                                                    <button class="btn btn-success btn-sm">Hesapla</button>
+                                                    <div class="mt-2">
+                                                        <strong>Potansiyel Tasarruf:</strong> <span class="text-success">45-90 TL/ay</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="savings-chart p-3 border rounded">
+                                                    <h6><i class="fas fa-chart-pie text-info me-2"></i>Tasarruf Dağılımı</h6>
+                                                    <div class="text-center">
+                                                        <div class="d-flex justify-content-between mb-2">
+                                                            <span>Aydınlatma</span>
+                                                            <strong class="text-warning">%25</strong>
+                                                        </div>
+                                                        <div class="d-flex justify-content-between mb-2">
+                                                            <span>Isıtma/Soğutma</span>
+                                                            <strong class="text-danger">%40</strong>
+                                                        </div>
+                                                        <div class="d-flex justify-content-between mb-2">
+                                                            <span>Ev Aletleri</span>
+                                                            <strong class="text-primary">%20</strong>
+                                                        </div>
+                                                        <div class="d-flex justify-content-between">
+                                                            <span>Diğer</span>
+                                                            <strong class="text-success">%15</strong>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="content-section mb-4">
+                                        <h3>📋 Adım Adım Uygulama Planı</h3>
+                                        <p>Enerji tasarrufunu aşamalı olarak uygulayarak en iyi sonuçları elde edin.</p>
+                                        
+                                        <div class="timeline">
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-success rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>1. Hafta:</strong> LED ampuller ile değiştirme
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-primary rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>2. Hafta:</strong> Akıllı termostat kurulumu
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-warning rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>3. Hafta:</strong> Enerji verimli cihaz değişimi
+                                                </div>
+                                            </div>
+                                            <div class="timeline-item d-flex mb-3">
+                                                <div class="timeline-marker bg-info rounded-circle me-3" style="width: 20px; height: 20px; min-width: 20px;"></div>
+                                                <div>
+                                                    <strong>4. Hafta:</strong> İzolasyon iyileştirmeleri
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="content-section mb-4">
+                                        <h3>💡 Uzman İpuçları</h3>
+                                        <div class="expert-tips">
+                                            <div class="tip-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="tip-avatar me-3">
+                                                        <i class="fas fa-user-tie text-success fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Enerji Uzmanı Mehmet Yılmaz</h6>
+                                                        <small class="text-muted">Enerji Verimliliği Danışmanı</small>
+                                                        <p class="mt-2 mb-0">"Küçük değişiklikler büyük farklar yaratır. LED ampuller ve akıllı termostatlar ile başlayarak %15-20 tasarruf elde edebilirsiniz."</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="tip-card p-3 border rounded mb-3">
+                                                <div class="d-flex align-items-start">
+                                                    <div class="tip-avatar me-3">
+                                                        <i class="fas fa-user-tie text-primary fa-2x"></i>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="mb-1">Çevre Mühendisi Ayşe Kaya</h6>
+                                                        <small class="text-muted">Sürdürülebilir Yaşam Uzmanı</small>
+                                                        <p class="mt-2 mb-0">"Enerji tasarrufu sadece ekonomik değil, aynı zamanda çevresel açıdan da kritik. Her ev %30 tasarruf potansiyeline sahip."</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <!-- Sidebar -->
+                            <div class="col-lg-4">
+                                <div class="solution-sidebar">
+                                    <!-- Related Solutions -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-link me-2"></i>
+                                            İlgili Çözümler
+                                        </h5>
+                                        <div class="related-solutions">
+                                            <div class="solution-item d-flex mb-3 p-2 border rounded">
+                                                <img src="https://source.unsplash.com/80x60/?transport" class="me-3 rounded" alt="Ulaşım" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Sürdürülebilir Ulaşım</h6>
+                                                    <small class="text-muted">Karbon ayak izini azaltın</small>
+                                                </div>
+                                            </div>
+                                            <div class="solution-item d-flex mb-3 p-2 border rounded">
+                                                <img src="https://source.unsplash.com/80x60/?recycling" class="me-3 rounded" alt="Geri Dönüşüm" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Geri Dönüşüm</h6>
+                                                    <small class="text-muted">Atık yönetimi teknikleri</small>
+                                                </div>
+                                            </div>
+                                            <div class="solution-item d-flex mb-3 p-2 border rounded">
+                                                <img src="https://source.unsplash.com/80x60/?gardening" class="me-3 rounded" alt="Bahçe" style="width: 80px; height: 60px; object-fit: cover;">
+                                                <div>
+                                                    <h6 class="small mb-1">Yeşil Bahçe</h6>
+                                                    <small class="text-muted">Sürdürülebilir bahçıvanlık</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Energy Saving Stats -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-chart-bar me-2"></i>
+                                            Tasarruf İstatistikleri
+                                        </h5>
+                                        <div class="energy-stats">
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Ortalama Tasarruf</span>
+                                                <strong class="text-success">%30</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>Yıllık Tasarruf</span>
+                                                <strong class="text-primary">1,500 TL</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded mb-2">
+                                                <span>CO₂ Azalımı</span>
+                                                <strong class="text-info">2.5 ton</strong>
+                                            </div>
+                                            <div class="stat-item d-flex justify-content-between p-2 border rounded">
+                                                <span>Yatırım Geri Dönüşü</span>
+                                                <strong class="text-warning">8-12 ay</strong>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Quick Actions -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-bolt me-2"></i>
+                                            Hızlı Aksiyonlar
+                                        </h5>
+                                        <div class="quick-actions">
+                                            <button class="btn btn-success btn-sm w-100 mb-2">
+                                                <i class="fas fa-download me-1"></i>Tasarruf Rehberi İndir
+                                            </button>
+                                            <button class="btn btn-primary btn-sm w-100 mb-2">
+                                                <i class="fas fa-calculator me-1"></i>Tasarruf Hesaplayıcısı
+                                            </button>
+                                            <button class="btn btn-info btn-sm w-100">
+                                                <i class="fas fa-calendar me-1"></i>Uzman Danışmanlığı
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Share Buttons -->
+                                    <div class="sidebar-section mb-4">
+                                        <h5 class="border-bottom pb-2">
+                                            <i class="fas fa-share-alt me-2"></i>
+                                            Paylaş
+                                        </h5>
+                                        <div class="share-buttons">
+                                            <button class="btn btn-primary btn-sm me-2 mb-2">
+                                                <i class="fab fa-facebook me-1"></i>Facebook
+                                            </button>
+                                            <button class="btn btn-info btn-sm me-2 mb-2">
+                                                <i class="fab fa-twitter me-1"></i>Twitter
+                                            </button>
+                                            <button class="btn btn-success btn-sm me-2 mb-2">
+                                                <i class="fab fa-whatsapp me-1"></i>WhatsApp
+                                            </button>
+                                            <button class="btn btn-secondary btn-sm mb-2">
+                                                <i class="fas fa-link me-1"></i>Kopyala
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Newsletter Signup -->
+                                    <div class="sidebar-section">
+                                        <div class="card bg-light">
+                                            <div class="card-body text-center">
+                                                <i class="fas fa-home text-success fa-2x mb-3"></i>
+                                                <h6>Enerji Tasarrufu Haberleri</h6>
+                                                <p class="small text-muted">Güncel enerji tasarrufu ipuçlarını e-posta ile alın</p>
+                                                <div class="input-group mb-3">
+                                                    <input type="email" class="form-control form-control-sm" placeholder="E-posta adresiniz">
+                                                    <button class="btn btn-success btn-sm" type="button">
+                                                        <i class="fas fa-paper-plane"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        <i class="fas fa-times me-1"></i>Kapat
+                    </button>
+                    <button type="button" class="btn btn-success">
+                        <i class="fas fa-bookmark me-1"></i>Kaydet
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                        <i class="fas fa-print me-1"></i>Yazdır
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-brand mb-4">
+                        <i class="fas fa-globe-americas text-success fa-2x me-3"></i>
+                        <h5 class="d-inline">ClimateGuard</h5>
+                    </div>
+                    <p>İklim değişikliğiyle mücadelede bilgi ve eylem platformu. Sürdürülebilir bir gelecek için birlikte çalışıyoruz.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="social-link me-3" title="Twitter">
+                            <i class="fab fa-twitter fa-lg"></i>
+                        </a>
+                        <a href="#" class="social-link me-3" title="Instagram">
+                            <i class="fab fa-instagram fa-lg"></i>
+                        </a>
+                        <a href="#" class="social-link me-3" title="LinkedIn">
+                            <i class="fab fa-linkedin fa-lg"></i>
+                        </a>
+                        <a href="#" class="social-link" title="YouTube">
+                            <i class="fab fa-youtube fa-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-link text-success me-2"></i>
+                        Hızlı Linkler
+                    </h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2">
+                            <a href="#news">
+                                <i class="fas fa-chevron-right me-2"></i>Haberler
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#articles">
+                                <i class="fas fa-chevron-right me-2"></i>Makaleler
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#solutions">
+                                <i class="fas fa-chevron-right me-2"></i>Çözümler
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#events">
+                                <i class="fas fa-chevron-right me-2"></i>Etkinlikler
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#about">
+                                <i class="fas fa-chevron-right me-2"></i>Hakkımızda
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-envelope text-success me-2"></i>
+                        İletişim
+                    </h5>
+                    <div class="contact-info">
+                        <div class="contact-item mb-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            <span>info@climateguard.org</span>
+                        </div>
+                        <div class="contact-item mb-2">
+                            <i class="fas fa-phone me-2"></i>
+                            <span>+90 212 555 0123</span>
+                        </div>
+                        <div class="contact-item mb-2">
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <span>İstanbul, Türkiye</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock me-2"></i>
+                            <span>09:00 - 18:00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-newspaper text-success me-2"></i>
+                        Bülten
+                    </h5>
+                    <p>İklim değişikliği konusundaki güncel gelişmelerden haberdar olun.</p>
+                    <div class="newsletter-form">
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="E-posta adresiniz" aria-label="E-posta adresiniz">
+                            <button class="btn btn-success" type="button">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">© 2025 ClimateGuard. Tüm hakları saklıdır.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-muted me-3">Gizlilik Politikası</a>
+                    <a href="#" class="text-muted me-3">Kullanım Şartları</a>
+                    <a href="#" class="text-muted">Çerez Politikası</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                navbar.style.backdropFilter = 'blur(10px)';
+            } else {
+                navbar.style.background = '#ffffff';
+                navbar.style.backdropFilter = 'none';
+            }
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card, .fact-card, .about-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Newsletter form submission
+        document.querySelector('.newsletter-form .btn').addEventListener('click', function() {
+            const email = document.querySelector('.newsletter-form input[type="email"]').value;
+            if (email && email.includes('@')) {
+                this.innerHTML = '<i class="fas fa-check"></i>';
+                this.classList.remove('btn-success');
+                this.classList.add('btn-outline-success');
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-paper-plane"></i>';
+                    this.classList.remove('btn-outline-success');
+                    this.classList.add('btn-success');
+                    document.querySelector('.newsletter-form input[type="email"]').value = '';
+                }, 2000);
+            }
+        });
+
+        // Modal form handling
+        document.querySelectorAll('#loginModal .btn-primary, #registerModal .btn-primary').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const form = this.closest('.modal-body');
+                const inputs = form.querySelectorAll('input');
+                let isValid = true;
+                
+                inputs.forEach(input => {
+                    if (!input.value.trim()) {
+                        isValid = false;
+                        input.classList.add('is-invalid');
+                    } else {
+                        input.classList.remove('is-invalid');
+                    }
+                });
+                
+                if (isValid) {
+                    this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> İşleniyor...';
+                    this.disabled = true;
+                    
+                    setTimeout(() => {
+                        this.innerHTML = '<i class="fas fa-check"></i> Başarılı!';
+                        setTimeout(() => {
+                            bootstrap.Modal.getInstance(this.closest('.modal')).hide();
+                            this.innerHTML = this.getAttribute('data-original-text') || 'Giriş Yap';
+                            this.disabled = false;
+                            inputs.forEach(input => input.value = '');
+                        }, 1000);
+                    }, 1500);
+                }
+            });
+        });
+
+        // Store original button text
+        document.querySelectorAll('#loginModal .btn-primary, #registerModal .btn-primary').forEach(btn => {
+            btn.setAttribute('data-original-text', btn.innerHTML);
+        });
+
+        // Add loading animation to images
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('load', function() {
+                this.style.opacity = '1';
+            });
+            
+            img.addEventListener('error', function() {
+                this.src = 'https://via.placeholder.com/400x200?text=Resim+Yüklenemedi';
+            });
+        });
+
+        // Initialize tooltips
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+
+        // Add scroll to top functionality
+        const scrollToTopBtn = document.createElement('button');
+        scrollToTopBtn.innerHTML = '<i class="fas fa-arrow-up"></i>';
+        scrollToTopBtn.className = 'btn btn-success scroll-to-top';
+        scrollToTopBtn.style.cssText = `
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: none;
+            box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+        `;
+        document.body.appendChild(scrollToTopBtn);
+
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                scrollToTopBtn.style.display = 'block';
+            } else {
+                scrollToTopBtn.style.display = 'none';
+            }
+        });
+
+        scrollToTopBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Add hover effect to cards
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        console.log('ClimateGuard website loaded successfully! 🌍');
+    </script>
+</body>
+</html>
